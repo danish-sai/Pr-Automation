@@ -1,0 +1,89 @@
+PR Automation Scraper
+📌 Objective
+
+The objective of this project is to automate the process of collecting journalists’ contact details (emails, names, roles, LinkedIn profiles, etc.) from Google search results based on specific keywords and niches. This will help streamline PR outreach campaigns by providing organized and verified contact lists.
+
+🛠️ Tools & Technologies Used
+
+Python 3.x
+
+BeautifulSoup4 – for parsing HTML
+
+Requests – for sending HTTP requests
+
+Google Search Results (direct scraping)
+
+Tkinter – GUI for input (search keyword and niche)
+
+gspread – for exporting results to Google Sheets
+
+OAuth2 Google Service Account – for authentication with Google Sheets
+
+⚙️ Features
+
+User-friendly GUI for entering the search keyword and niche.
+
+Scrapes all available Google search result pages (not limited to the first page).
+
+Extracts:
+
+Journalist name
+
+Role
+
+Email (if available)
+
+LinkedIn profile (if available)
+
+Source URL
+
+Removes duplicate entries.
+
+Exports final data into Google Sheets.
+
+🖥️ Setup & Environment
+1. Clone Repository
+git clone https://github.com/AlwaysWinningForever/PR-Automation.git
+cd PR-Automation
+
+2. Install Dependencies
+pip install -r requirements.txt
+
+3. Google Sheets Setup
+
+Create a Google Cloud Project.
+
+Enable Google Sheets API.
+
+Generate a Service Account Key (JSON file).
+
+Share your target Google Sheet with the service account email.
+
+4. Run the Application
+python main.py
+
+🚀 Procedure
+
+Launch the script → GUI will prompt for search keyword and niche.
+
+The script will query Google and scrape all result pages.
+
+Extracted results are automatically cleaned (duplicates removed).
+
+Final dataset is saved to Google Sheets for further use.
+
+✅ Expected Outcomes
+
+A structured Google Sheet containing:
+
+Journalist name
+
+Email address
+
+Role
+
+LinkedIn profile
+
+Source URL
+
+Ready-to-use PR contact lists.

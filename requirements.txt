@@ -1,0 +1,6 @@
+beautifulsoup4
+ddgs
+gspread
+oauth2client
+matplotlib
+requests
